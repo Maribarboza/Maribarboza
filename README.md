@@ -25,6 +25,3 @@ Sou formada pelo **Google UX Design Professional Certificate** (concluído em 28
 
 ---
 
-### 📫 Contato
-
-*   **LinkedIn:** [marianabarboza11](https://br.linkedin.com/in/marianabarboza11)
